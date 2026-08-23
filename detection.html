@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SilentSOS - Protection Active</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body class="detection-body">
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🛡 SilentSOS
+        </div>
+
+        <div class="monitoring-status">
+            <span class="status-dot"></span>
+            Monitoring Active
+        </div>
+
+    </nav>
+
+
+    <main class="detection-container">
+
+        <div class="detection-header">
+
+            <p class="tag">PROTECTION MODE</p>
+
+            <h1>Gesture Detection</h1>
+
+            <p>
+                Keep your hand visible in front of the camera.
+            </p>
+
+        </div>
+
+
+        <div class="camera-container">
+
+            <video id="camera" autoplay playsinline></video>
+
+        </div>
+
+
+        <div class="gesture-status">
+
+            <div>
+
+                <p class="status-label">
+                    GESTURE STATUS
+                </p>
+
+                <h2 id="gestureText">
+                    No Gesture Detected
+                </h2>
+
+            </div>
+
+            <div class="camera-status">
+
+                <span class="camera-dot"></span>
+
+                Camera Active
+
+            </div>
+
+        </div>
+
+
+        <button class="stop-btn" onclick="stopProtection()">
+            Stop Protection
+        </button>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

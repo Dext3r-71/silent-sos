@@ -1,0 +1,472 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: #ffffff;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    height: 75px;
+    padding: 0 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #111111;
+    border-bottom: 1px solid #252525;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.nav-status {
+    color: #888888;
+    font-size: 14px;
+}
+
+
+/* =========================
+   HOME PAGE
+========================= */
+
+.hero {
+    min-height: calc(100vh - 75px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 100px;
+
+    padding: 40px 10%;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tag {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    color: #ff3b3b;
+
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.1;
+
+    margin-bottom: 25px;
+
+    color: #ffffff;
+}
+
+.hero h1 span {
+    color: #ff3b3b;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 1.6;
+
+    color: #a0a0a0;
+
+    max-width: 500px;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   START BUTTON
+========================= */
+
+.start-btn {
+    border: none;
+
+    padding: 17px 30px;
+
+    background: #e63946;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow: 0 8px 25px rgba(230, 57, 70, 0.25);
+}
+
+.start-btn:hover {
+    transform: translateY(-3px);
+    background: #ff4d5a;
+}
+
+.start-btn span {
+    margin-left: 10px;
+    font-size: 20px;
+}
+
+
+/* =========================
+   SHIELD
+========================= */
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.shield {
+    width: 230px;
+    height: 230px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 100px;
+
+    background: #171717;
+
+    border: 1px solid #292929;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+
+/* =========================
+   HOW IT WORKS
+========================= */
+
+.how-it-works {
+    padding: 70px 10%;
+
+    background: #111111;
+
+    border-top: 1px solid #202020;
+}
+
+.how-it-works h2 {
+    text-align: center;
+    font-size: 35px;
+
+    margin-bottom: 50px;
+
+    color: white;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+
+    gap: 30px;
+}
+
+.step-card {
+    width: 300px;
+
+    padding: 30px;
+
+    border: 1px solid #2a2a2a;
+
+    border-radius: 12px;
+
+    background: #171717;
+
+    transition: 0.3s;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+    border-color: #e63946;
+}
+
+.step-number {
+    font-size: 14px;
+    font-weight: bold;
+
+    color: #ff3b3b;
+
+    margin-bottom: 20px;
+}
+
+.step-card h3 {
+    margin-bottom: 10px;
+    color: white;
+}
+
+.step-card p {
+    color: #888888;
+    line-height: 1.5;
+}
+
+
+/* =========================
+   DETECTION PAGE
+========================= */
+
+.detection-body {
+    height: 100vh;
+    overflow: hidden;
+}
+
+
+/* NAVBAR STATUS */
+
+.monitoring-status {
+    font-size: 14px;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #ffffff;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+
+    background: #2ecc71;
+
+    border-radius: 50%;
+
+    display: inline-block;
+
+    box-shadow: 0 0 10px rgba(46, 204, 113, 0.6);
+}
+
+
+/* MAIN DETECTION AREA */
+
+.detection-container {
+    height: calc(100vh - 75px);
+
+    max-width: 1000px;
+
+    margin: auto;
+
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+/* DETECTION HEADER */
+
+.detection-header {
+    margin-bottom: 15px;
+}
+
+.detection-header h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.detection-header p {
+    color: #888888;
+}
+
+
+/* =========================
+   CAMERA
+========================= */
+
+.camera-container {
+    width: 100%;
+    max-width: 700px;
+
+    background: #000000;
+
+    border: 1px solid #292929;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    aspect-ratio: 16 / 9;
+
+    margin: 10px auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#camera {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* =========================
+   GESTURE STATUS
+========================= */
+
+.gesture-status {
+    width: 100%;
+    max-width: 700px;
+
+    margin: 10px auto;
+
+    padding: 18px 25px;
+
+    background: #171717;
+
+    border: 1px solid #292929;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    text-align: left;
+}
+
+.status-label {
+    font-size: 11px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    color: #777777;
+
+    margin-bottom: 5px;
+}
+
+.gesture-status h2 {
+    font-size: 22px;
+    color: #ffffff;
+}
+
+.camera-status {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #aaaaaa;
+}
+
+.camera-dot {
+    width: 10px;
+    height: 10px;
+
+    background: #2ecc71;
+
+    border-radius: 50%;
+
+    display: inline-block;
+
+    box-shadow: 0 0 10px rgba(46, 204, 113, 0.6);
+}
+
+
+/* =========================
+   STOP BUTTON
+========================= */
+
+.stop-btn {
+    border: 1px solid #333333;
+
+    padding: 12px 25px;
+
+    background: #1c1c1c;
+
+    color: white;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    margin-top: 5px;
+}
+
+.stop-btn:hover {
+    background: #e63946;
+    border-color: #e63946;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 50px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .steps {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gesture-status {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .nav-status {
+        display: none;
+    }
+
+    .detection-container {
+        padding: 15px;
+    }
+
+    .detection-header h1 {
+        font-size: 28px;
+    }
+
+}
